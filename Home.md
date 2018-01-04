@@ -5,13 +5,32 @@
 1. Update Wordpress to latest version
 1. Optional: Delete Other preinstalled plugins?
 1. SSH into EC2 machine
-1. `apt-get update && apt-get upgrade`
+1. `apt-get update && apt-get upgrade -y`
 1. Install WP-CLI (Instructions: http://wp-cli.org/)
-1. Back on admin site, install VersionPress
+1. Back on admin site, install VersionPress 4.0-beta
 
 # Test1:
-1. Activate VersionPress BEFORE installing git. It won't fully install, but thats ok
-1. `` 
+1. Activate VersionPress BEFORE installing git. It won't fully install, but thats what we want for now
+1. `apt-get install -y git`
+1. `git config --global user.name "<github username>"`
+1. `git config --global user.email "<github email>"`
+1. `git clone https://github.com/mdev1200/website-changes-test.git` 
+1. Merge newly cloned folder with `~/apps/wordpress/htdocs/`
+1. `wp vp restore-site --siteurl='http://localhost/mysite' --require=wp-content/plugins/versionpress/src/Cli/vp.php`
+## Problems: If  wp or wp vp throws error. Update wp-config.php file. Remove ALL filters and add `if (!empty)` checks for variables. 
 
-
+# Test2
+1. `apt-get install -y git`
+1. `git config --global user.name "<github username>"`
+1. `git config --global user.email "<github email>"`
+1. Activate VersionPress
+1. `cd ~/apps/wordpress/htdocs/`
+1. `cp -r wp-content/plugins/versionpress ~/apps/wordpress/htdocs/`
+1. `git init`
+1. `git remote add origin git@github.com:mdev1200/website-changes-test.git`
+1. `git fetch`
+1. `git reset --hard origin/master  # will force all files to match remote repo`
+1. `git checkout -t origin/master`
+1. `mv ~/apps/wordpress/versionpress/{.,}* wp-content/plugins/versionpress/ `
+1. `wp vp restore-site --siteurl='http://localhost/mysite' --require=wp-content/plugins/versionpress/src/Cli/vp.php`
 
