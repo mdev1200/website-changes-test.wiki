@@ -28,8 +28,8 @@
 1. `git config --global user.email "<github email>"`
 1. Activate VersionPress
 1. `cd ~/apps/wordpress/htdocs/`
-1. `cp -r wp-content/plugins/versionpress ~/apps/wordpress/htdocs/`
-1. `cp wp-config.php ~/apps/wordpress/`
+1. `sudo cp -r wp-content/plugins/versionpress ~/apps/wordpress/`
+1. `sudo cp wp-config.php ~/apps/wordpress/`
 1. `git init`
 1. `git remote add origin git@github.com:mdev1200/website-changes-test.git`
 1. `git fetch`
