@@ -38,5 +38,9 @@
 1. Skip these 2 if merge just works
    1. `mv ~/apps/wordpress/versionpress/{.,}* wp-content/plugins/versionpress/ `
    1. `mv ~/apps/wordpress/wp-config.php ~/apps/wordpress/htdocs/`
+1.  sudo su -s /bin/bash daemon ()
+1. `export PATH=/opt/bitnami/varnish/bin:/opt/bitnami/sqlite/bin:/opt/bitnami/php/bin:/opt/bitnami/mysql/bin:/opt/bitnami/apache2/bin:/opt/bitnami/common/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games`
+
+
 1. `wp vp restore-site --siteurl='http://<siteurl>' --require=wp-content/plugins/versionpress/src/Cli/vp.php`
 
