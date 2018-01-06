@@ -3,11 +3,14 @@
 1. Log into Wordpress admin site `<public-ip>/admin`
 1. Get password from system log on AWS console
 1. Update Wordpress to latest version
-1. Optional: Delete Other preinstalled plugins?
-1. SSH into EC2 machine
+1. Optional: Delete Other preinstalled plugins
+1. SSH into EC2 machine (`login as: bitnami`)
+1. `sudo su`
 1. `apt-get update && apt-get upgrade -y`
+1. `exit #from sudo user shell`
 1. Install WP-CLI (Instructions: http://wp-cli.org/)
-1. Back on admin site, install VersionPress 4.0-beta
+1. Download versionpress 4.0 beta from https://github.com/versionpress/versionpress/releases
+1. Back on admin site, install VersionPress 4.0-beta 
 
 # Test1:
 1. Activate VersionPress BEFORE installing git. It won't fully install, but thats what we want for now
@@ -20,7 +23,7 @@
 ## Problems: If  wp or wp vp throws error. Update wp-config.php file. Remove ALL filters and add `if (!empty)` checks for variables. 
 
 # Test2
-1. `apt-get install -y git`
+1. `sudo apt-get install -y git`
 1. `git config --global user.name "<github username>"`
 1. `git config --global user.email "<github email>"`
 1. Activate VersionPress
