@@ -36,7 +36,7 @@
 1. `git reset --hard origin/master  # will force all files to match remote repo`
 1. `git checkout -t origin/master`
 1. Skip these 2 if merge just works
- 1. `mv ~/apps/wordpress/versionpress/{.,}* wp-content/plugins/versionpress/ `
- 1. `mv ~/apps/wordpress/wp-config.php ~/apps/wordpress/htdocs/`
+   1. `mv ~/apps/wordpress/versionpress/{.,}* wp-content/plugins/versionpress/ `
+   1. `mv ~/apps/wordpress/wp-config.php ~/apps/wordpress/htdocs/`
 1. `wp vp restore-site --siteurl='http://<siteurl>' --require=wp-content/plugins/versionpress/src/Cli/vp.php`
 
