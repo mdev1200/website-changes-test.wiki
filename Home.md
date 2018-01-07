@@ -12,7 +12,7 @@
 1. Download versionpress 4.0 beta from https://github.com/versionpress/versionpress/releases
 1. Back on admin site, install VersionPress 4.0-beta 
 
-# Test1:
+# Local:
 1. Activate VersionPress BEFORE installing git. It won't fully install, but thats what we want for now
 1. `apt-get install -y git`
 1. `git config --global user.name "<github username>"`
